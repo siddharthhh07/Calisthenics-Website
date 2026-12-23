@@ -1,0 +1,345 @@
+<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calisthenics By Siddharth</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e9ede5;
+            color: #303b32;
+        }
+
+        nav {
+            background-color: #303b32;
+            padding: 18px 10%;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #e9ede5;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 1px;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            color: #a9c0a5;
+        }
+
+        header {
+            text-align: center;
+            padding: 75px 20px 55px;
+        }
+
+        header h1 {
+            font-size: 42px;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            color: #657a65;
+            letter-spacing: 2px;
+            font-size: 13px;
+        }
+
+        section {
+            padding: 55px 10%;
+            text-align: center;
+        }
+
+        section h2 {
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .section-subtitle {
+            color: #657a65;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        /* Workout Levels */
+
+        .workout-levels {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .level-card {
+            background-color: #dce4d7;
+            border: 1px solid #bdcbb9;
+            padding: 25px 10px;
+            color: #303b32;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-decoration: none;
+            box-shadow: 4px 4px 0 #bdcbb9;
+            transition: 0.2s;
+        }
+
+        .level-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 4px 8px 0 #bdcbb9;
+        }
+
+        .level-card:active {
+            transform: translate(3px, 3px);
+            box-shadow: 0 0 0 #bdcbb9;
+        }
+
+        /* About */
+
+        #about {
+            background-color: #dce4d7;
+        }
+
+        #about p {
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+            color: #536e54;
+        }
+
+        /* Exercise Categories */
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .category-card {
+            background-color: #dce4d7;
+            border: 1px solid #bdcbb9;
+            padding: 25px 10px;
+            font-weight: bold;
+        }
+
+        /* Specific Skill Workouts */
+
+        #skills {
+            background-color: #dce4d7;
+        }
+
+        .skill-level {
+            max-width: 800px;
+            margin: 22px auto;
+            text-align: left;
+        }
+
+        .skill-level h3 {
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #536e54;
+            border-bottom: 1px solid #bdcbb9;
+            padding-bottom: 7px;
+            letter-spacing: 1px;
+        }
+
+        .skill-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+
+        .skill-card {
+            background-color: #e9ede5;
+            border: 1px solid #bdcbb9;
+            padding: 14px 10px;
+            text-align: center;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .coming-soon {
+            margin: 28px auto 0;
+            padding: 15px;
+            max-width: 800px;
+            border: 1px dashed #718b70;
+            color: #536e54;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+        }
+
+        footer {
+            background-color: #303b32;
+            color: #e9ede5;
+            text-align: center;
+            padding: 25px;
+            font-size: 12px;
+            letter-spacing: 1px;
+        }
+
+        #top-button {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #536e54;
+            color: white;
+            border: none;
+            padding: 12px 16px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+
+        #top-button:hover {
+            background-color: #303b32;
+        }
+
+        @media (max-width: 700px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+
+            .workout-levels,
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .skill-grid {
+                grid-template-columns: 1fr;
+            }
+
+            nav {
+                gap: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#workouts">WORKOUTS</a>
+        <a href="#about">ABOUT</a>
+        <a href="#categories">EXERCISES</a>
+        <a href="#skills">SKILLS</a>
+    </nav>
+
+    <header id="home">
+        <h1>Calisthenics By Siddharth</h1>
+        <p>BUILD STRENGTH. MASTER YOUR BODY. KEEP PROGRESSING.</p>
+    </header>
+
+    <section id="workouts">
+        <h2>Simple Full Body Calisthenics Workout PDFs</h2>
+        <p class="section-subtitle">
+            Choose your experience level and access your workout plan.
+        </p>
+
+        <div class="workout-levels">
+            <a href="Beginner Calisthenics Plan.pdf" class="level-card">BEGINNER</a>
+            <a href="#" class="level-card">INTERMEDIATE</a>
+            <a href="#" class="level-card">ADVANCED</a>
+            <a href="#" class="level-card">ELITE</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>About</h2>
+        <p>
+            A platform dedicated to calisthenics, bodyweight training,
+            strength development and learning new skills.
+        </p>
+    </section>
+
+    <section id="categories">
+        <h2>Exercise Categories</h2>
+        <p class="section-subtitle">
+            Explore the main areas of calisthenics training.
+        </p>
+
+        <div class="category-grid">
+            <div class="category-card">PUSH</div>
+            <div class="category-card">PULL</div>
+            <div class="category-card">CORE</div>
+            <div class="category-card">LEGS</div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Specific Skill Workouts</h2>
+        <p class="section-subtitle">
+            Explore skills according to your level.
+        </p>
+
+        <div class="skill-level">
+            <h3>BEGINNER</h3>
+            <div class="skill-grid">
+                <div class="skill-card">Frog Stand</div>
+                <div class="skill-card">Wall Handstand</div>
+                <div class="skill-card">Tuck L-Sit</div>
+            </div>
+        </div>
+
+        <div class="skill-level">
+            <h3>INTERMEDIATE</h3>
+            <div class="skill-grid">
+                <div class="skill-card">L-Sit</div>
+                <div class="skill-card">Elbow Lever</div>
+                <div class="skill-card">Handstand</div>
+            </div>
+        </div>
+
+        <div class="skill-level">
+            <h3>ADVANCED</h3>
+            <div class="skill-grid">
+                <div class="skill-card">Muscle-Up</div>
+                <div class="skill-card">Back Lever</div>
+                <div class="skill-card">Front Lever</div>
+            </div>
+        </div>
+
+        <div class="skill-level">
+            <h3>ELITE</h3>
+            <div class="skill-grid">
+                <div class="skill-card">Full Planche</div>
+                <div class="skill-card">One-Arm Handstand</div>
+                <div class="skill-card">Planche Push-Up</div>
+            </div>
+        </div>
+
+        <div class="coming-soon">
+            SKILL-SPECIFIC WORKOUT PLANS — COMING SOON
+        </div>
+    </section>
+
+    <footer>
+        CALISTHENICS BY SIDDHARTH © 2026
+    </footer>
+
+    <button id="top-button"
+        onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+        ↑ TOP
+    </button>
+
+</body>
+</html>
